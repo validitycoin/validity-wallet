@@ -16,7 +16,7 @@ Hold, stake and swap VAL with keys that stay on your own computer.
 | <img src="assets/platform-macos.svg" alt="platform macOS"> | macOS 12 or later | [`validity-wallet-v13.2.1.1-macos.dmg`](https://github.com/validitycoin/validity-wallet/releases/latest/download/validity-wallet-v13.2.1.1-macos.dmg) |
 | <img src="assets/platform-linux.svg" alt="platform Linux"> | x64, Ubuntu 20.04 or later, or equivalent | [`validity-wallet-v13.2.1.1-linux.zip`](https://github.com/validitycoin/validity-wallet/releases/latest/download/validity-wallet-v13.2.1.1-linux.zip) |
 
-## SHA-256 checksums
+## SHA-256 checksums.
 <!-- SHA256-BEGIN -->
 | File | SHA-256 |
 | --- | --- |
